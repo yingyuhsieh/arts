@@ -1,0 +1,41 @@
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_00 to create new slide as new_視覺深潛：解碼《大使們》_slide_00.png
+ and add image The Ambassadors\images\
+ and use image The Ambassadors\images\
+ and make description large and clear
+ and make description clear
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 The Ambassadors\tw_slides\視覺深潛：解碼《大使們》_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 The Ambassadors\tw_slides\subtitle\視覺深潛：解碼《大使們》.txt and use same style of The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0005.png
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0006 to create new slide as new_視覺深潛：解碼《大使們》_slide_0006.png and use image The Ambassadors\images\The Ambassadors_層架.png and make the image larger and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide3.PNG
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0007 to create new slide as new_視覺深潛：解碼《大使們》_slide_0007.png and use left image The Ambassadors\images\The Ambassadors_丹特維爾的短劍鞘.png and use right image The_Ambassadors_手肘下的書頁邊緣.png and make description large and clear and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide5.PNG 
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0010 to create new slide as new_視覺深潛：解碼《大使們》_slide_0010.png and use image The Ambassadors\images\The Ambassadors_斷弦.png and make description large and clear and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide6.PNG 
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0012 to create new slide as new_視覺深潛：解碼《大使們》_slide_0012.png and use image The Ambassadors\images\The Ambassadors_灰白色的長形.png and make description large and clear and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide8.PNG 
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 The Ambassadors\tw_slides\視覺深潛：解碼《大使們》_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 The Ambassadors\tw_slides\subtitle\視覺深潛：解碼《大使們》.txt and use same style of The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0005.png
+Based on The Ambassadors\tw_slides\解構《大使們》\Slide9.PNG to create new slide as new_視覺深潛：解碼《大使們》_slide_0014.png and and make description large and clear and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide8.PNG 
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0015 to create new slide as new_視覺深潛：解碼《大使們》_slide_0015.png and use image The Ambassadors\images\The Ambassadors_十字苦像.png and make description large and clear and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide10.PNG 
+
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0020 to create new slide as new_視覺深潛：解碼《大使們》_slide_0020.png and make description and flow clear and add image The Ambassadors\images\Hans Holbein the Younger The Ambassadors 4K.png and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide6.PNG 
+
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0021 to create new slide as new_視覺深潛：解碼《大使們》_slide_0021.png and add left image The Ambassadors\images\Jean de Dinteville.jpg and add right image Georges de Selve.png and make description clear and use the style of The Ambassadors\tw_slides\解構《大使們》\Slide11.PNG 
+
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0022.png to create new slide as new_視覺深潛：解碼《大使們》_slide_0022.png and use contents in The Ambassadors\tw_slides\解構《大使們》\Slide14.PNG and make description large and clear
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 The Ambassadors\tw_slides\視覺深潛：解碼《大使們》_background.png and 使用 YouTube_PNG_設計風格_Prompt.md
+Based on content: 如果一幅畫的衣料、毛皮和金屬，都精細得幾乎可以觸摸，裡面卻出現一根斷掉的琴弦，你會怎麼理解？
+再看看那些測量時間與天體的儀器。有些設定並不一致；至於地板上的奇怪形狀，更不像正面觀看時應該出現的東西。
+這些細節讓《大使們》充滿問題，但我們先別急著把每一件物品都當成秘密密碼。看得見什麼，和它可能代表什麼，是兩個需要分開處理的問題。
+今天就帶著這個區分往下看：先描述畫面，再比較不同解釋。這樣一來，我們既能享受發現的樂趣，也能知道，哪些答案有證據支持，哪些仍然留有討論空間。
+to create a slide: new_視覺深潛：解碼《大使們》_slide_0002.png

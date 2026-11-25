@@ -1,7 +1,7 @@
 
-Based on <title>\tw_slides\update\<topic>_slide_00.png to create new slide as new_<topic>_slide_00.png
- and add image <title>\images\
- and use image <title>\images\
+Based on <topic>\tw_slides\update\<topic>_slide_00.png to create new slide as new_<topic>_slide_00.png
+ and add image <topic>\images\
+ and use image <topic>\images\
  and make description large and clear
  and make description clear
 
