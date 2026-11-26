@@ -25,9 +25,9 @@ $create-youtube-slides by <files>
 # Verify contents from AI
 Search web, review & make correction suggestion (繁中) 用 narrative 寫
 
-Title: <TC>
+Title: 解構霍爾拜因《大使們》：權力、天文儀器與「勿忘死亡」的終極密碼
 
-Title: <EN>
+Title: Decoding Holbein’s The Ambassadors: Symbols, Spies, and Death
 
 # 中文 Video 產生 slide images 並加上背景
 使用 $video-to-slides
