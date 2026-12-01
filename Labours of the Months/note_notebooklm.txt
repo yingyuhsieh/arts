@@ -18,7 +18,13 @@ $create-youtube-contents by <files>
 
 $create_google_doc_image_info by <file>
 
-$create-youtube-slides by <files>
+$create-youtube-slides by Labours of the Months/Pieter Bruegel Labours of the Months (complete).md and
+Labours of the Months/布魯哲爾家族的藝術延續.md
+Labours of the Months/布魯哲爾藝術世家.md
+主要介紹 Labours of the Months 六幅作品，後介紹布魯哲爾家族
+背景風格描述：
+Use a richly detailed Northern Renaissance landscape style inspired by Pieter Bruegel the Elder, particularly his Labours of the Months (1565), with earthy ochre, golden wheat yellow, muted olive green, warm terracotta, deep umber, cool blue-gray, and snowy ivory tones, combining finely layered oil-painted textures with panoramic landscapes, elevated viewpoints, expansive atmospheric perspectives, rolling hills, rugged mountains, winding rivers, rustic Flemish villages, and small animated peasant figures engaged in agricultural labor and everyday activities, incorporating seasonal transitions from luminous summer harvests and golden autumn fields to somber early spring landscapes and silent snow-covered valleys, creating a poetic atmosphere of rural life, human resilience, natural rhythms, and humanity’s intimate relationship with the changing seasons, while preserving expansive atmospheric skies, softly textured landscapes, restrained narrative details, and carefully balanced negative space so the artworks, titles, and subtitles remain visually dominant.
+
 
 ------------------
 
@@ -31,22 +37,22 @@ Title: <EN>
 
 # 中文 Video 產生 slide images 並加上背景
 使用 $video-to-slides
-Video path: ./Labours of the Months/.mp4
+Video path: ./Labours of the Months/布魯哲爾的六季：消失的春天與五幅永恆的風景.mp4
 背景風格描述：
 Use a richly detailed Northern Renaissance landscape style inspired by Pieter Bruegel the Elder, particularly his Labours of the Months (1565), with earthy ochre, golden wheat yellow, muted olive green, warm terracotta, deep umber, cool blue-gray, and snowy ivory tones, combining finely layered oil-painted textures with panoramic landscapes, elevated viewpoints, expansive atmospheric perspectives, rolling hills, rugged mountains, winding rivers, rustic Flemish villages, and small animated peasant figures engaged in agricultural labor and everyday activities, incorporating seasonal transitions from luminous summer harvests and golden autumn fields to somber early spring landscapes and silent snow-covered valleys, creating a poetic atmosphere of rural life, human resilience, natural rhythms, and humanity’s intimate relationship with the changing seasons, while preserving expansive atmospheric skies, softly textured landscapes, restrained narrative details, and carefully balanced negative space so the artworks, titles, and subtitles remain visually dominant.
 
 
 # English Video 產生 slide images 並加上背景
 使用 $video-to-slides
-Video path: ./Labours of the Months/.mp4
+Video path: ./Labours of the Months/Bruegel_s_Six_Seasons.mp4
 背景風格描述：
 Use a richly detailed Northern Renaissance landscape style inspired by Pieter Bruegel the Elder, particularly his Labours of the Months (1565), with earthy ochre, golden wheat yellow, muted olive green, warm terracotta, deep umber, cool blue-gray, and snowy ivory tones, combining finely layered oil-painted textures with panoramic landscapes, elevated viewpoints, expansive atmospheric perspectives, rolling hills, rugged mountains, winding rivers, rustic Flemish villages, and small animated peasant figures engaged in agricultural labor and everyday activities, incorporating seasonal transitions from luminous summer harvests and golden autumn fields to somber early spring landscapes and silent snow-covered valleys, creating a poetic atmosphere of rural life, human resilience, natural rhythms, and humanity’s intimate relationship with the changing seasons, while preserving expansive atmospheric skies, softly textured landscapes, restrained narrative details, and carefully balanced negative space so the artworks, titles, and subtitles remain visually dominant.
 
 
 # 中文 Replace 1st slide with youtbute thumimage
 # English Replace 1st slide with youtbute thumimage
-Replace ./Labours of the Months/tw_slides/update/.png by ./Labours of the Months/YouTube/.png with size 3840x2160
-Replace ./Labours of the Months/en_slides/update/.png by ./Labours of the Months/YouTube/.png with size 3840x2160
+Replace ./Labours of the Months/tw_slides/update/.png with size 3840x2160
+Replace ./Labours of the Months/en_slides/update/.png by ./Labours of the Months/YouTube/Don't Look Directly: Hans Holbein’s Hidden Illusion in The Ambassadors.png with size 3840x2160
 
 
 # 產生中文 video

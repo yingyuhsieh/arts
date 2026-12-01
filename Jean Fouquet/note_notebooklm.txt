@@ -24,8 +24,8 @@ $create-youtube-slides by <files>
 
 # Verify contents from AI
 Search web, review & make correction suggestion (繁中) 用 narrative 寫
-
-Title: 沒有王冠的國王：讓・傅凱如何畫出法國的權力？
+沒有王冠的國王：讓・傅凱如何畫出法國的權力？
+Title: 
 
 Title: Framing Power - How Jean Fouquet Rebuilt the French Royal Image
 
@@ -77,11 +77,11 @@ Use $youtube-and-social-media-post with
 Use $tw-video-integrate-audio-slide to combine my 中文 narration audio, slide images, script, and timing manifest into a YouTube-ready MP4.Use $tw-video-integrate-audio-slide to create a YouTube-ready video from:
 
 - Narration script:
-  ./Jean Fouquet/tw_slides/subtitle/.txt
+  ./Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt
 - PNG slides:
   ./Jean Fouquet/tw_slides/update
 - Narration audio:
-  ./Jean Fouquet/tw_slides/.m4a
+  ./Jean Fouquet/tw_slides/Sounds.m4a
 - Timing manifest:
   ./Jean Fouquet/tw_slides/slide_manifest.json
 
@@ -93,7 +93,7 @@ Use $en-video-integrate-audio-slide to combine my English narration audio, slide
 - Narration script:
   ./Jean Fouquet/en_slides/subtitle/.txt
 - PNG slides:
-  ./Jean Fouquet/en_slides/updateß
+  ./Jean Fouquet/en_slides/update
 - Narration audio:
   ./Jean Fouquet/en_slides/.m4a
 - Timing manifest:
@@ -126,3 +126,18 @@ Example: search 超現實主義 in $Google Drive
 用 The Jean Fouquet/en_slides/update/Fouquet_s_Visual_Power_slide_0005.png 參考它的旁白 in The Jean Fouquet/en_slides/subtitle/Fouquet_s_Visual_Power.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
 用 The Jean Fouquet/en_slides/update/Fouquet_s_Visual_Power_slide_0015.png 參考它的旁白 in The Jean Fouquet/en_slides/subtitle/Fouquet_s_Visual_Power.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
 用 The Jean Fouquet/en_slides/update/Fouquet_s_Visual_Power_slide_0019.png 參考它的旁白 in The Jean Fouquet/en_slides/subtitle/Fouquet_s_Visual_Power.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0003.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0003.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0007.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0008.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0014.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0015.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out
+
+用 The Jean Fouquet/tw_slides/update/重建讓・傅凱：權威、微觀世界與歷史_slide_0016.png 參考它的旁白 in The Jean Fouquet/tw_slides/subtitle/重建讓・傅凱：權威、微觀世界與歷史.txt 做出 圖文解說動畫 size 3840x2160, don't zoom in/out

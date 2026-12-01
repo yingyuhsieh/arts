@@ -1,0 +1,18 @@
+{
+  "manifest": "/Users/yingyuhsieh/Desktop/mcp/arts/Labours of the Months/tw_slides/布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_manifest.json",
+  "original_count": 19,
+  "supplemental_count": 1,
+  "original_final": {
+    "from": "布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0019.png",
+    "to": "布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0020.png",
+    "sha256": "1738ef1a80439fc2d0e3f9474e6fbe3c7c29f5133af18f6a2b823a795f9e7c94"
+  },
+  "supplemental_renames": [
+    {
+      "from": "布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0020.png",
+      "to": "布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0019.png"
+    }
+  ],
+  "subtitle": "/Users/yingyuhsieh/Desktop/mcp/arts/Labours of the Months/tw_slides/subtitle/布魯哲爾的六季：消失的春天與五幅永恆的風景.txt",
+  "record": "/Users/yingyuhsieh/Desktop/mcp/arts/Labours of the Months/tw_slides/update/布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_reorder.json"
+}

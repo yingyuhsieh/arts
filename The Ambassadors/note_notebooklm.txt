@@ -25,9 +25,9 @@ $create-youtube-slides by <files>
 # Verify contents from AI
 Search web, review & make correction suggestion (繁中) 用 narrative 寫
 
-Title: 解構霍爾拜因《大使們》：權力、天文儀器與「勿忘死亡」的終極密碼
+Title: 正面看是天才畫作，斜著看竟然是骷髏？小漢斯·霍爾拜因《大使們》隱藏透視大解密
 
-Title: Decoding Holbein’s The Ambassadors: Symbols, Spies, and Death
+Title: Don't Look Directly: Hans Holbein’s Hidden Illusion in The Ambassadors
 
 # 中文 Video 產生 slide images 並加上背景
 使用 $video-to-slides
@@ -45,8 +45,9 @@ Use a meticulously detailed Northern Renaissance oil-painting style inspired by 
 
 # 中文 Replace 1st slide with youtbute thumimage
 # English Replace 1st slide with youtbute thumimage
-Replace ./The Ambassadors/tw_slides/update/.png by ./The Ambassadors/YouTube/.png with size 3840x2160
-Replace ./The Ambassadors/en_slides/update/.png by ./The Ambassadors/YouTube/.png with size 3840x2160
+Replace ./The Ambassadors/tw_slides/update/Holbein_s_The_Ambassadors_slide_0001.png by ./Labours of the Months/YouTube/正面看是天才畫作，斜著看竟然是骷髏？小漢斯·霍爾拜因《大使們》隱藏透視大解密.png with size 3840x2160
+Replace ./The Ambassadors/en_slides/update/視覺深潛：解碼《大使們》_slide_0001.png by ./Labours of the Months/YouTube/Don't Look Directly: Hans Holbein’s Hidden Illusion in The Ambassadors.png with size 3840x2160
+
 
 
 # 產生中文 video
@@ -57,9 +58,9 @@ Replace ./The Ambassadors/en_slides/update/.png by ./The Ambassadors/YouTube/.pn
 ./The Ambassadors/tw_slides/tw_slides/update
 
 # 產生English video
-Use $en-make-video.
+Use $en-make-video
 Narration:
-./The Ambassadors/en_slides/subtitle/.txt
+./The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt
 Images:
 ./The Ambassadors/en_slides/update
 

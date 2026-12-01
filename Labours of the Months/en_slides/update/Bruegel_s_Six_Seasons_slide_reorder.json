@@ -1,0 +1,21 @@
+{
+  "manifest": "/Users/yingyuhsieh/Desktop/mcp/arts/Labours of the Months/en_slides/Bruegel_s_Six_Seasons_slide_manifest.json",
+  "original_count": 23,
+  "supplemental_count": 2,
+  "original_final": {
+    "from": "Bruegel_s_Six_Seasons_slide_0023.png",
+    "to": "Bruegel_s_Six_Seasons_slide_0025.png",
+    "sha256": "59d530ad1bc934618471777a878333dab09633d4b9c5c28b6d0dc342086706d6"
+  },
+  "supplemental_renames": [
+    {
+      "from": "Bruegel_s_Six_Seasons_slide_0024.png",
+      "to": "Bruegel_s_Six_Seasons_slide_0023.png"
+    },
+    {
+      "from": "Bruegel_s_Six_Seasons_slide_0025.png",
+      "to": "Bruegel_s_Six_Seasons_slide_0024.png"
+    }
+  ],
+  "subtitle": "/Users/yingyuhsieh/Desktop/mcp/arts/Labours of the Months/en_slides/subtitle/Bruegel_s_Six_Seasons.txt"
+}
