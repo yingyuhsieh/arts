@@ -1,0 +1,88 @@
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_00.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_00.png
+ and add image Domenico Ghirlandaio\images\
+ and use image Domenico Ghirlandaio\images\
+ and make description large and clear
+ and make description clear
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 Domenico Ghirlandaio\tw_slides\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 Domenico Ghirlandaio\tw_slides\subtitle\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人.txt
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0002.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0002.png and add image Domenico Ghirlandaio\images\聖母誕生 Birth of the Virgin (Birth of Mary).jpg (make it as style of Domenico Ghirlandaio\tw_slides\把佛羅倫斯畫進聖經\Slide1.PNG) and make description large and clear
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0003.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0003.png and use image Domenico Ghirlandaio\images\聖母誕生 Birth of the Virgin (Birth of Mary).jpg and based on description "這是托納博尼禮拜堂的《聖母的誕生》。請先看看房間裡的陳設，再把視線移向前來探望的女性。她們的衣服、髮型與姿態，都帶有十五世紀佛羅倫斯上流社會的特色。
+這個場景來自後世流傳的聖母生平故事。吉蘭達約把它放進一間講究的住宅，讓照顧產婦、迎接訪客等生活細節進入宗教敘事。
+房間的建築線條安排出清楚的深度，人物也各有位置。畫家讓古老故事在當代觀眾熟悉的環境中展開。今天，我們欣賞這幅畫時，也能從中觀察當時人們如何想像家庭生活、禮儀與信仰。" 標注現代的場景加上虛線和說明
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0004.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0003.png and use image Domenico Ghirlandaio\images\Domenico Ghirlandaio The Birth of St. John the Baptist 施洗約翰的誕生 and make description large and clear'
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0005.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0005.png and add image Domenico Ghirlandaio\images\Tornabuoni Chapel  托納布尼教堂.jpg mark "托納布尼教堂", Sassetti Chapel 薩塞蒂禮拜堂.JPG mark "薩塞蒂禮拜堂"
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0006.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0006.png and use image Domenico Ghirlandaio\images\聖傑羅姆在書齋中 Saint Jerome in His Study.jpg and make the image larger and make description large and clear
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0007.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0007.png and use image Domenico Ghirlandaio\images\最後的晚餐（諸聖教堂版） The Last Supper (Ognissanti).jpg and make the image larger and make description large and clear
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0008.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0008.png and make flow and description large and clear
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0009.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0009.png and use image Domenico Ghirlandaio\images\召喚首批使徒 The Calling of the First Apostles.jpg and make flow and description large and clear
+
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0010.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0010.png and use image Domenico Ghirlandaio\images\召喚首批使徒 The Calling of the First Apostles.jpg and make the image larger and make description large and clear and add image Domenico Ghirlandaio\images\Vocation of the Apostles 召叫使徒 - 1.png, Vocation of the Apostles 召叫使徒 - 2.png, Vocation of the Apostles 召叫使徒 - 3.png
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0011.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0011.png and add left image Domenico Ghirlandaio\images\Sassetti Chapel\Sassetti Chapel - One Column.png mark "薩塞蒂禮拜堂" and Domenico Ghirlandaio\images\Tornabuoni Chapel\Tornabuoni Chapel - 2x6.png mark "托納博尼禮拜堂"
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0012.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0012.png and add image Domenico Ghirlandaio\images\Portrait of the Donor Francesco Sassetti.jpg and Ghirlandaio_Portrait_of_the_Donor_Francesco_Sassetti2.jpg and for both images mark "贊助人弗朗切斯科·薩塞蒂與妻子內拉·科爾西跪像"
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0013.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0013.png and make description large and clear
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0014.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0014.png and add left image Domenico Ghirlandaio\images\托納布歐尼禮拜堂壁畫系列（整體系列） Tornabuoni Chapel Frescoes.jpg mark "托納布歐尼禮拜堂壁畫" and right image 喬凡娜·托納布歐尼肖像 Portrait of Giovanna Tornabuoni.jpg mark "喬凡娜·托納布歐尼肖像"
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0015.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0015.png and add image Domenico Ghirlandaio\images\老人與孫子 An Old Man and His Grandson (Portrait of an Old Man and a Young Boy).jpg mark "老人與孫子"
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0016.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0016.png and add image Domenico Ghirlandaio\images\Michelangelo di Lodovico.jpg mark "米開朗基羅",  The ceiling of the Sistine Chapel_2.png mark "西斯汀禮拜堂天頂畫"
+
+
+Based on Domenico Ghirlandaio\tw_slides\update\多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0017.png to create new slide as new_多梅尼科・吉蘭達約：把佛羅倫斯畫進聖經的人_slide_0017.png and add image Domenico Ghirlandaio\images\The Visitation 聖母訪親.jpg mark "聖母訪親", Adoration of the Magi 三博士來朝.jpg mark "三博士來朝"
+
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_00.png to create new slide as new_Domenico_Ghirlandaio_slide_00.png
+ and add image Domenico Ghirlandaio\images\
+ and use image Domenico Ghirlandaio\images\
+ and make description large and clear
+ and make description clear
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 Domenico Ghirlandaio\en_slides\Domenico_Ghirlandaio_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 Domenico Ghirlandaio\en_slides\subtitle\Domenico_Ghirlandaio.txt
+
+
+
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_00021.png to create new slide as new_Domenico_Ghirlandaio_slide_00021.png and add image Domenico Ghirlandaio\images\Expulsion of Joachim from the Temple 1486–1490 若亞敬被逐出聖殿 .jpg mark "Expulsion of Joachim from the Temple (1486–1490)" and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0019.png to create new slide as new_Domenico_Ghirlandaio_slide_0019.png and make the flow and description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_00017.png to create new slide as new_Domenico_Ghirlandaio_slide_00017.png and add image Domenico Ghirlandaio\images\老人與孫子 An Old Man and His Grandson (Portrait of an Old Man and a Young Boy).jpg and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_00016.png to create new slide as new_Domenico_Ghirlandaio_slide_00016.png and add image Domenico Ghirlandaio\images\喬凡娜·托納布歐尼肖像 Portrait of Giovanna Tornabuoni poet and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_00013.png to create new slide as new_Domenico_Ghirlandaio_slide_00013.png and use image Domenico Ghirlandaio\images\Domenico Ghirlandaio The Birth of St. John the Baptist 施洗約翰的誕生.jpg and make the image larger and make the description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_00012_1.png to create new slide as new_Domenico_Ghirlandaio_slide_00012_1.png and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0012.png to create new slide as new_Domenico_Ghirlandaio_slide_0012.png and add image Domenico Ghirlandaio\images\Death and Assumption of the Virgin 1486-1490.jpg mark "Death and Assumption of the Virgin (1486-1490) and add image Domenico Ghirlandaio\images\Madonna della Cintola con santi 1483–1561.jpg mark "Madonna della Cintola con santi (1483–1561)" and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0011.png to create new slide as new_Domenico_Ghirlandaio_slide_0011.png and (add image Domenico Ghirlandaio\images\Sassetti Chapel 薩塞蒂禮拜堂.JPG and Sassetti Chapel - One Column.png mark them "Sassetti Chapel") and (add image Domenico Ghirlandaio\images\托納布歐尼禮拜堂壁畫系列（整體系列） Tornabuoni Chapel Frescoes.JPG and Tornabuoni Chapel - 2x6.png mark them "Tornabuoni Chapel") 
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0009.png to create new slide as new_Domenico_Ghirlandaio_slide_0009.png and use left image Domenico Ghirlandaio\images\聖傑羅姆在書齋中 Saint Jerome in His Study.jpg mark "Saint Jerome in His Study" and use right image Domenico Ghirlandaio\images\最後的晚餐（諸聖教堂版） The Last Supper (Ognissanti).jpg mar "The Last Supper"
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0008_1.png to create new slide as new_Domenico_Ghirlandaio_slide_0008_1.png and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0008.png to create new slide as new_Domenico_Ghirlandaio_slide_0008.png and make description and flow large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0002.png to create new slide as new_Domenico_Ghirlandaio_slide_0002.png and add image Domenico Ghirlandaio\images\Appearance of the Angel to Zacharias 1486–1490 天使向撒迦利亞顯現.jpg mark "Appearance of the Angel to Zacharias 1486–1490" and Expulsion of Joachim from the Temple 1486–1490 若亞敬被逐出聖殿 .jpg mark "Expulsion of Joachim from the Temple 1486–1490" and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0003.png to create new slide as new_Domenico_Ghirlandaio_slide_0003.png and use image Domenico Ghirlandaio\images\聖母誕生 Birth of the Virgin (Birth of Mary).jpg and make the image larger and make description large and clear
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0005.png to create new slide as new_Domenico_Ghirlandaio_slide_0005.png and use image Domenico Ghirlandaio\images\Domenico Ghirlandaio The Birth of St. John the Baptist 施洗約翰的誕生.jpg and make the image larger and make description large
+
+Based on Domenico Ghirlandaio\en_slides\update\Domenico_Ghirlandaio_slide_0006.png to create new slide as new_Domenico_Ghirlandaio_slide_0006.png and use image Domenico Ghirlandaio\images\天使向匝加利亞顯現 Apparition of the Angel to Zacharias.jpg and make the image larger and make description large

@@ -37,7 +37,10 @@ Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_s
 
 Based on The Ambassadors\en_slides\update\Holbein_s_The_Ambassadors_slide_0017.png to create new slide as new_Holbein_s_The_Ambassadors_slide_0017.png and make description and flow large and clear
 
-Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0015.png to create new slide as new_Holbein_s_The_Ambassadors_slide_0018.png translate to Engliish and use background as The Ambassadors\en_slides\update\Holbein_s_The_Ambassadors_slide_0006.png reduce descriptions
+Based on The Ambassadors\tw_slides\update\視覺深潛：解碼《大使們》_slide_0019.png to create new slide as new_Holbein_s_The_Ambassadors_slide_0019.png and decription "What has changed now that we have seen the skull? The clothing is still richly painted, the instruments still invite investigation, and the two men still meet us with composed expressions. Yet our experience of them has become less settled. We know that the picture contains something a frontal view cannot fully reveal.
+That offers a useful habit for looking at art: begin with what attracts your attention, then notice what resists an immediate explanation. Changing position can help—and so can examining a small detail or learning more about the object’s history." to pick images from The Ambassadors\images for better presentation.
+
+Based on 
 
 
 
