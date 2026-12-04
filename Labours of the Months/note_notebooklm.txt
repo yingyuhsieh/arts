@@ -25,15 +25,22 @@ Labours of the Months/布魯哲爾藝術世家.md
 背景風格描述：
 Use a richly detailed Northern Renaissance landscape style inspired by Pieter Bruegel the Elder, particularly his Labours of the Months (1565), with earthy ochre, golden wheat yellow, muted olive green, warm terracotta, deep umber, cool blue-gray, and snowy ivory tones, combining finely layered oil-painted textures with panoramic landscapes, elevated viewpoints, expansive atmospheric perspectives, rolling hills, rugged mountains, winding rivers, rustic Flemish villages, and small animated peasant figures engaged in agricultural labor and everyday activities, incorporating seasonal transitions from luminous summer harvests and golden autumn fields to somber early spring landscapes and silent snow-covered valleys, creating a poetic atmosphere of rural life, human resilience, natural rhythms, and humanity’s intimate relationship with the changing seasons, while preserving expansive atmospheric skies, softly textured landscapes, restrained narrative details, and carefully balanced negative space so the artworks, titles, and subtitles remain visually dominant.
 
+$create-youtube-slides by 
+Labours of the Months/布魯哲爾家族的藝術延續.md and Labours of the Months/布魯哲爾藝術世家.md
+主要介紹布魯哲爾家族
+背景風格描述：
+Use a richly detailed Northern Renaissance landscape style inspired by Pieter Bruegel the Elder, particularly his Labours of the Months (1565), with earthy ochre, golden wheat yellow, muted olive green, warm terracotta, deep umber, cool blue-gray, and snowy ivory tones, combining finely layered oil-painted textures with panoramic landscapes, elevated viewpoints, expansive atmospheric perspectives, rolling hills, rugged mountains, winding rivers, rustic Flemish villages, and small animated peasant figures engaged in agricultural labor and everyday activities, incorporating seasonal transitions from luminous summer harvests and golden autumn fields to somber early spring landscapes and silent snow-covered valleys, creating a poetic atmosphere of rural life, human resilience, natural rhythms, and humanity’s intimate relationship with the changing seasons, while preserving expansive atmospheric skies, softly textured landscapes, restrained narrative details, and carefully balanced negative space so the artworks, titles, and subtitles remain visually dominant.
+
+
 
 ------------------
 
 # Verify contents from AI
 Search web, review & make correction suggestion (繁中) 用 narrative 寫
 
-Title: <TC>
+Title: 從雪中獵人到金黃麥田：布魯哲爾如何畫出一整年？
 
-Title: <EN>
+Title: From Hunters in the Snow to Golden Wheat: Bruegel's Year in Paint
 
 # 中文 Video 產生 slide images 並加上背景
 使用 $video-to-slides
@@ -51,8 +58,8 @@ Use a richly detailed Northern Renaissance landscape style inspired by Pieter Br
 
 # 中文 Replace 1st slide with youtbute thumimage
 # English Replace 1st slide with youtbute thumimage
-Replace ./Labours of the Months/tw_slides/update/.png with size 3840x2160
-Replace ./Labours of the Months/en_slides/update/.png by ./Labours of the Months/YouTube/Don't Look Directly: Hans Holbein’s Hidden Illusion in The Ambassadors.png with size 3840x2160
+Replace ./Labours of the Months/tw_slides/update/布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0001.png by Labours of the Months\YouTube\從雪中獵人到金黃麥田：布魯哲爾如何畫出一整年？.png with size 3840x2160
+Replace ./Labours of the Months/en_slides/update/Bruegel_s_Six_Seasons_slide_0001.png by ./Labours of the Months\YouTube\From Hunters in the Snow to Golden Wheat Bruegel's Year in Paint.png with size 3840x2160
 
 
 # 產生中文 video

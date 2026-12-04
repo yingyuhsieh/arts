@@ -1,0 +1,157 @@
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_00.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_00.png
+ and add image Labours of the Months\images\
+ and use image Labours of the Months\images\
+ and make description large and clear
+ and make description clear
+
+
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 Labours of the Months\en_slides\Bruegel_s_Six_Seasons_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 Labours of the Months\tw_slides\subtitle\布魯哲爾的六季：消失的春天與五幅永恆的風景.txt
+
+Based on Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide10.PNG to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0020.png and make description clear
+
+Based on Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide11.PNG and use slide content and image in  Labours of the Months\tw_slides\Brueghel_Dynasty_family_tw\Slide6.PNG and slide content and image in Labours of the Months\tw_slides\Brueghel_Dynasty_family_tw\Slide7.PNG to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0020.png and make description clear
+
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0018.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0018.png and add image Labours of the Months\images\維也納藝術史博物館 Kunsthistorisches Museum.jpg mark "維也納藝術史博物館" and thumb images of 陰沉的一天、牧群歸來、雪中獵人 beside it and add image Labours of the Months\images\Lobkowicz 洛克維茲宮 Palace.png mark "洛克維茲宮" and thumb image of 乾草收割 beside it and add image Labours of the Months\images\紐約大都會藝術博物館 Metropolitan Museum of Art.jpg mark "紐約大都會藝術博物館" and thumb image of 收割者 beside it and make description clear
+ 
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0018.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0018.png and add image Labours of the Months\images\Labours of the Months\images\Bruegel_Labours_3x2.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0017.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0017.png and make image larger and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_00.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_00.png
+ and add image Labours of the Months\images\
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0016.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0016.png and use left image Labours of the Months\images\06. The Hunters in the Snow 雪中獵人_01.png and use right image Labours of the Months\images\06. The Hunters in the Snow 雪中獵人_02.png and make description large and clear
+
+Use Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide8.PNG and save as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0015.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0014.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0014.png and use left image Labours of the Months\images\05. The Return of the Herd 牧歸_01.png  and use right image Labours of the Months\images\05. The Return of the Herd 牧歸_02.png and make description large and clear
+
+Use Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide7.PNG and save as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0013.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0012.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0012.png and add image Labours of the Months\images\04. The Harvesters 豐收_03.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0011.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0011.png and add image Labours of the Months\images\04. The Harvesters 豐收_01.png, 04. The Harvesters 豐收_02.png, 04. The Harvesters 豐收_03.png and make description large and clear
+
+Use Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide6.PNG and save as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0010.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0009.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0009.png and add image Labours of the Months\images\03. The Hay Harvest 收乾草_01.png, 03. The Hay Harvest 收乾草_02.png and make description large and clear
+
+Use Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide5.PNG and save as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0008.png and make description large and clear
+
+Use Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide4.PNG and save as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0006.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0005.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0005.png and use left image Labours of the Months\images\01. The Gloomy Day 陰沉的一天_1.png and right image 01. The Gloomy Day 陰沉的一天_2.png and make description large and clear
+
+Use Labours of the Months\tw_slides\Labours_of_the_Months_TW\Slide3.PNG and save as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0004.png and make description large and clear
+
+Merge Labours of the Months\tw_slides\布魯哲爾的六季\Slide2.PNG and Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0003.png and create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0003.png
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0002.png to create new slide as new_布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0002.png and add image Labours of the Months\images\Bruegel_Labours_images\Bruegel Labours 6x1.png and make description large and clear
+
+
+
+
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_00.png to create new slide as new_Bruegel_s_Six_Seasons_slide_00.png
+ and add image Labours of the Months\images\
+ and use image Labours of the Months\images\
+ and make description large and clear
+ and make description clear
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 Labours of the Months\en_slides\Bruegel_s_Six_Seasons_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 Labours of the Months\en_slides\subtitle\Bruegel_s_Six_Seasons.txt
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_0022.png to create new slide as new_Bruegel_s_Six_Seasons_slide_0022.png and add image Labours of the Months\images\Labours of the Months\images\Bruegel_Labours_3x2.png and make description large and clear
+
+Based on Labours of the Months\images\working.jpg to create new slide as new_Bruegel_s_Six_Seasons_slide_020.png and translate to English and size is 1280x720
+
+Cobime Labours of the Months\en_slides\Bruegel’s_Broken_Year\Slide12.PNG and Labours of the Months\en_slides\Bruegel’s_Broken_Year\Slide13.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0020.png and use images in Labours of the Months\images\Bruegel_Labours_images as thumb images on top
+
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_0018.png to create new slide as new_Bruegel_s_Six_Seasons_slide_0018.png and use left image Labours of the Months\images\06. The Hunters in the Snow 雪中獵人_01.png and use right image Labours of the Months\images\06. The Hunters in the Snow 雪中獵人_02.png and make description large and clear
+
+Based on Labours of the Months\en_slides\Labours_of_the_Months_EN\Slide8.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0017.png and make description large and clear
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_0016.png to create new slide as new_Bruegel_s_Six_Seasons_slide_0016.png and add image Labours of the Months\images\05. The Return of the Herd 牧歸_03.png and make description large and clear
+
+Based on Labours of the Months\en_slides\Labours_of_the_Months_EN\Slide7.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0015.png and make description large and clear
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_0013.png to create new slide as new_Bruegel_s_Six_Seasons_slide_0013.png and add image Labours of the Months\images\04. The Harvesters 豐收_01.png, 04. The Harvesters 豐收_02.png, 04. The Harvesters 豐收_03.png and make description large and clear
+
+Based on Labours of the Months\en_slides\Labours_of_the_Months_EN\Slide6.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0012.png and make description large and clear
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_0011.png to create new slide as new_Bruegel_s_Six_Seasons_slide_001.png and add image Labours of the Months\images\03. The Hay Harvest 收乾草_01.png, 03. The Hay Harvest 收乾草_02.png, 03. The Hay Harvest 收乾草_03.png and make description large and clear
+
+Based on Labours of the Months\en_slides\Labours_of_the_Months_EN\Slide5.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0010.png and make description large and clear
+
+Based on Labours of the Months\en_slides\Labours_of_the_Months_EN\Slide4.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0008.png and make description large and clear
+
+Based on Labours of the Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_0007.png to create new slide as new_Bruegel_s_Six_Seasons_slide_0007.png and use left image Labours of the Months\images\01. The Gloomy Day 陰沉的一天_1.png and use right image Labours of the Months\images\01. The Gloomy Day 陰沉的一天_2.png
+
+Based on Labours of the Months\en_slides\Labours_of_the_Months_EN\Slide3.PNG to create new slide as new_Bruegel_s_Six_Seasons_slide_0004.png and make description large and clear
+
+Based on Labours of the Months\tw_slides\update\布魯哲爾的六季：消失的春天與五幅永恆的風景_slide_0003.pngg to create new slide as new_Bruegel_s_Six_Seasons_slide_0003.png and trasnlate the contents to English.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Based on Labours of the Months\en_slides\update\Bruegel_s_Six_Seasons_slide_00.png to create new slide as new_Bruegel_s_Six_Seasons_slide_00.png
+ and add image Labours of the Months\images\
+ and use image Labours of the Months\images\
+ and make description large and clear
+ and make description clear
+
+
+以下是 png 要用在 YouTubbe 影片的 slides，請將它們做成可以吸引觀看者。輸出 size 1280x720
+Background 使用 Labours of the Months\en_slides\Bruegel_s_Six_Seasons_background.png and 使用 YouTube_PNG_設計風格_Prompt.md and 讀取 slide 內容 Labours of the Months\en_slides\subtitle\Bruegel_s_Six_Seasons.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
