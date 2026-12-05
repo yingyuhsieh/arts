@@ -1,0 +1,76 @@
+{
+  "audio": "Sounds.m4a",
+  "audio_sha256": "37be9155aadceebb0708375e3380a96966bc0c4f35d9e767e90e46de8a2aa66b",
+  "audio_duration_seconds": 1018.133333,
+  "timing_method": "Script section starts aligned to the supplied Sounds.m4a. Cuts placed in verified pauses before each section.",
+  "slides": [
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0001.png",
+      "start": 0.0
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0002.png",
+      "start": 58.167
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0003.png",
+      "start": 115.2
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0004.png",
+      "start": 181.667
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0005.png",
+      "start": 238.55
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0006.png",
+      "start": 298.6
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0007.png",
+      "start": 370.167
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0008.png",
+      "start": 440.3
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0009.png",
+      "start": 522.65
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0010.png",
+      "start": 589.55
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0011.png",
+      "start": 642.0
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0012.png",
+      "start": 704.45
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0013.png",
+      "start": 777.65
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0014.png",
+      "start": 847.05
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0015.png",
+      "start": 913.55
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0016.png",
+      "start": 965.55
+    },
+    {
+      "filename": "視覺深潛：解碼《大使們》_slide_0017.png",
+      "start": 1010.75
+    }
+  ]
+}

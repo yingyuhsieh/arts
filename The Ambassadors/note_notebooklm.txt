@@ -45,8 +45,8 @@ Use a meticulously detailed Northern Renaissance oil-painting style inspired by 
 
 # 中文 Replace 1st slide with youtbute thumimage
 # English Replace 1st slide with youtbute thumimage
-Replace ./The Ambassadors/tw_slides/update/Holbein_s_The_Ambassadors_slide_0001.png by ./Labours of the Months/YouTube/正面看是天才畫作，斜著看竟然是骷髏？小漢斯·霍爾拜因《大使們》隱藏透視大解密.png with size 3840x2160
-Replace ./The Ambassadors/en_slides/update/視覺深潛：解碼《大使們》_slide_0001.png by ./Labours of the Months/YouTube/Don't Look Directly: Hans Holbein’s Hidden Illusion in The Ambassadors.png with size 3840x2160
+Replace ./The Ambassadors/tw_slides/update/Holbein_s_The_Ambassadors_slide_0001.png by ./The Ambassadors/YouTube/正面看是天才畫作，斜著看竟然是骷髏？小漢斯·霍爾拜因《大使們》隱藏透視大解密.png with size 3840x2160
+Replace ./The Ambassadors/en_slides/update/視覺深潛：解碼《大使們》_slide_0001.png by ./The Ambassadors/YouTube/Don't Look Directly: Hans Holbein’s Hidden Illusion in The Ambassadors.png with size 3840x2160
 
 
 
@@ -78,7 +78,7 @@ Use $youtube-and-social-media-post with
 Use $tw-video-integrate-audio-slide to combine my 中文 narration audio, slide images, script, and timing manifest into a YouTube-ready MP4.Use $tw-video-integrate-audio-slide to create a YouTube-ready video from:
 
 - Narration script:
-  ./The Ambassadors/tw_slides/subtitle/.txt
+  ./The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt
 - PNG slides:
   ./The Ambassadors/tw_slides/update
 - Narration audio:
@@ -121,3 +121,40 @@ Example: search 超現實主義 in $Google Drive
 
 用 The Ambassadors/en_slides/update/.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/.txt 做出 圖文解說動畫 size 3840x2160
 
+
+
+
+=== EN ===
+
+用 The Ambassadors/en_slides/update/Holbein_s_The_Ambassadors_slide_0003.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/en_slides/update/Holbein_s_The_Ambassadors_slide_0005.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/en_slides/update/Holbein_s_The_Ambassadors_slide_0008.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/en_slides/update/Holbein_s_The_Ambassadors_slide_0009.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/en_slides/update/Holbein_s_The_Ambassadors_slide_0011.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/en_slides/update/Holbein_s_The_Ambassadors_slide_0013.png 參考它的旁白 in The Ambassadors/en_slides/subtitle/Holbein_s_The_Ambassadors.txt 做出 圖文解說動畫 size 3840x2160
+
+
+
+=== TW === 
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0002.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0003.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0004.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0005.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0006.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0007.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0009.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0011.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
+
+用 The Ambassadors/tw_slides/update/視覺深潛：解碼《大使們》_slide_0015.png 參考它的旁白 in The Ambassadors/tw_slides/subtitle/視覺深潛：解碼《大使們》.txt 做出 圖文解說動畫 size 3840x2160
